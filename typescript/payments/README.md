@@ -15,7 +15,7 @@ pagination. Each operation has a `raw/` (fetch) and, where the SDK covers it, an
 
 ## Prerequisites
 
-Node 18.18+ and a sandbox `PAGOU_API_TOKEN` (see the [TypeScript README](../README.md#setup)).
+Node.js (22.x from 22.13, 24.x or 26+) and a sandbox `PAGOU_API_TOKEN` (see the [TypeScript README](../README.md#setup)).
 `npm install` at the `typescript/` root. **Sandbox dependency:** these calls create real sandbox
 transactions.
 

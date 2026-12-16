@@ -3,9 +3,9 @@
 if ENV["COVERAGE"]
   require "simplecov"
   SimpleCov.start do
-    add_filter "/tests/"
-    add_group "Library", "lib"
-    add_group "Webhooks", "webhooks"
+    skip "/tests/"
+    group "Library", "lib"
+    group "Webhooks", "webhooks"
   end
 end
 

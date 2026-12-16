@@ -2,12 +2,12 @@
   "language": "typescript",
   "displayName": "TypeScript / Node",
   "runtime": {
-    "minVersion": "18.18",
-    "currentVersion": "20.x",
-    "notes": "Uses the native fetch API (Node 18+). Also runs on Bun and Deno."
+    "minVersion": "22.13",
+    "currentVersion": "26.x",
+    "notes": "Uses the native fetch API. Also runs on Bun and Deno."
   },
   "variants": ["raw-http", "api-sdk"],
-  "sdk": { "package": "@pagouai/api-sdk", "version": "^0.2.9" },
+  "sdk": { "package": "@pagouai/api-sdk", "version": "^0.2.18" },
   "flows": {
     "payments": {
       "state": "complete",

@@ -7,7 +7,7 @@ Create a hosted checkout link and store the returned public identifier.
 
 ## Prerequisites
 
-Node 18.18+ and a sandbox `PAGOU_API_TOKEN` (see the [TypeScript README](../README.md#setup)).
+Node.js (22.x from 22.13, 24.x or 26+) and a sandbox `PAGOU_API_TOKEN` (see the [TypeScript README](../README.md#setup)).
 **Sandbox dependency:** creates a real sandbox link.
 
 ## Run command

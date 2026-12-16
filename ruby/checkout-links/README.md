@@ -7,7 +7,7 @@ Create a hosted checkout link and store the returned public identifier.
 
 ## Prerequisites
 
-Ruby 3.2+ and a sandbox `PAGOU_API_TOKEN` (see the [Ruby README](../README.md#setup)).
+Ruby 3.3+ and a sandbox `PAGOU_API_TOKEN` (see the [Ruby README](../README.md#setup)).
 **Sandbox dependency:** creates a real sandbox link.
 
 ## Run command

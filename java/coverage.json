@@ -53,7 +53,7 @@
     }
   },
   "tests": {
-    "framework": "junit5",
+    "framework": "junit6",
     "command": "mvn test",
     "coverageCommand": "mvn test"
   }

@@ -10,6 +10,11 @@ updates:
 
   - package-ecosystem: npm
     directory: "/typescript"
+    groups:
+      vitest:
+        patterns:
+          - "vitest"
+          - "@vitest/*"
     schedule:
       interval: weekly
     labels:
