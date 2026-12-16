@@ -67,12 +67,12 @@ para experimentar este repositório.
 4. **Execute um fluxo.** Cada README de fluxo documenta um único comando de execução, o payload de
    entrada, a resposta relevante e o erro esperado com o caminho de recuperação.
 
-Uma verificação mínima — listar transações para confirmar a autenticação e o caminho de rede:
+Defina `PAGOU_API_TOKEN` no terminal com seu token de sandbox e liste as transações para verificar a autenticação:
 
 ```bash
 curl --request GET \
   --url https://api.sandbox.pagou.ai/v2/transactions \
-  --header "Authorization: Bearer SEU_TOKEN_DE_SANDBOX"
+  --header "Authorization: Bearer ${PAGOU_API_TOKEN}"
 ```
 
 Uma resposta `200` indica que suas credenciais e o ambiente estão prontos.

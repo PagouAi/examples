@@ -66,12 +66,12 @@ this repository.
 4. **Run a flow.** Each flow README documents a single run command, the input payload, the relevant
    response, and the expected error and recovery path.
 
-A minimal sanity check — list transactions to confirm authentication and network path:
+Set `PAGOU_API_TOKEN` in your shell to your sandbox token, then list transactions to check authentication:
 
 ```bash
 curl --request GET \
   --url https://api.sandbox.pagou.ai/v2/transactions \
-  --header "Authorization: Bearer YOUR_SANDBOX_TOKEN"
+  --header "Authorization: Bearer ${PAGOU_API_TOKEN}"
 ```
 
 A `200` response means your credentials and environment are ready.
