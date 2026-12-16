@@ -13,7 +13,7 @@ change business state only on a confirmed event after reconciling against the AP
 
 ## Prerequisites
 
-Node 18.18+ and a sandbox `PAGOU_API_TOKEN` (reconciliation calls the API). Configure
+Node.js (22.x from 22.13, 24.x or 26+) and a sandbox `PAGOU_API_TOKEN` (reconciliation calls the API). Configure
 `PAGOU_WEBHOOK_URL` under **Settings → Integrations** so it points at this receiver's public URL.
 To sign those POSTs, set a **Security Token** on the webhook (create or edit). Leave the field
 blank to generate one automatically (“Leave blank to generate automatically.”), then store the

@@ -17,7 +17,7 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          node-version: "20"
+          node-version: "24"
 
       - name: Manifest is in sync with the snapshot
         run: node shared/contracts/tools/generate-manifest.mjs --check

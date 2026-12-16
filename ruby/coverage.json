@@ -2,8 +2,8 @@
   "language": "ruby",
   "displayName": "Ruby",
   "runtime": {
-    "minVersion": "3.2",
-    "currentVersion": "3.3",
+    "minVersion": "3.3",
+    "currentVersion": "3.4",
     "notes": "Uses only the standard library (net/http) for API calls; webrick backs the two demo servers."
   },
   "variants": ["raw-http"],

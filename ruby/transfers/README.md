@@ -13,7 +13,7 @@ state (`paid` / `rejected`) arrives via the transfer webhook family.
 
 ## Prerequisites
 
-Ruby 3.2+ and a sandbox `PAGOU_API_TOKEN` (see the [Ruby README](../README.md#setup)).
+Ruby 3.3+ and a sandbox `PAGOU_API_TOKEN` (see the [Ruby README](../README.md#setup)).
 **Sandbox dependency:** creates a real sandbox transfer.
 
 ## Run command

@@ -69,7 +69,7 @@ java/
                                 Refund, ListTransactions, SandboxAdvance, CardElementServer
     checkoutlinks/  subscriptions/  transfers/  webhooks/
   src/main/resources/card-element/index.html   browser Payment Element demo
-  src/test/java/ai/pagou/examples/             automated tests (JUnit 5)
+  src/test/java/ai/pagou/examples/             automated tests (JUnit 6)
   src/test/resources/fixtures/                 synthetic webhook envelopes
 ```
 

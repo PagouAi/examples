@@ -56,13 +56,13 @@ path filters so isolated changes only run the relevant jobs.
 
 | Language | Versions |
 | --- | --- |
-| TypeScript / Node | 20, 24 |
+| TypeScript / Node | 22.13.0, 24, 26 |
 | Python | 3.9, 3.13 |
-| PHP | 8.1, 8.3 |
+| PHP | 8.1, 8.3, 8.4 |
 | Java | 17, 21 |
 | .NET | 6.0, 8.0 |
 | Go | 1.21, 1.23 |
-| Ruby | 3.1, 3.3 |
+| Ruby | 3.3, 3.4 |
 
 The per-language runner (`.github/scripts/language-ci.sh`) detects each project manifest and runs the
 idiomatic install/lint/build/test. Languages with no example yet are skipped, so the matrix is green

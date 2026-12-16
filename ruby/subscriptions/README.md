@@ -13,7 +13,7 @@ past-due and cancellation are delivered as webhooks (see [../webhooks](../webhoo
 
 ## Prerequisites
 
-Ruby 3.2+, a sandbox `PAGOU_API_TOKEN`, and a `pgct_*` card token from the
+Ruby 3.3+, a sandbox `PAGOU_API_TOKEN`, and a `pgct_*` card token from the
 [Payment Element](../payments/card_element/) (subscription mode). Provide it as `PAGOU_CARD_TOKEN`.
 **Sandbox dependency:** creates a real sandbox customer and subscription.
 

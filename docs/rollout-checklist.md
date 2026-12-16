@@ -8,7 +8,7 @@ place. This file tracks what is done and what remains before the badge is lifted
 
 - [x] Every mandatory flow (Payments, Checkout links, Customers & subscriptions, Transfers, Webhooks)
       implemented in all seven V1 languages — see [coverage-matrix.md](coverage-matrix.md).
-- [x] Every mandatory flow has an automated test in every language (vitest, pytest, phpunit, junit5,
+- [x] Every mandatory flow has an automated test in every language (vitest, pytest, phpunit, junit6,
       xUnit, go test, minitest).
 - [x] Every language directory has an explicit owner in [`CODEOWNERS`](../CODEOWNERS).
 - [x] Each V1 language has a runnable project + `.env.example` + `README.md` + tests.

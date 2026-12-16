@@ -26,6 +26,7 @@ do_node() {
     any=1; echo "== node: $lang/$d =="; ( cd "$d"
       if [ -f package-lock.json ]; then run npm ci; else run npm install --no-audit --no-fund; fi
       run npm run lint --if-present
+      run npm run typecheck --if-present
       run npm run build --if-present
       run npm test --if-present )
   done
@@ -49,7 +50,7 @@ do_php() {
     any=1; echo "== php: $lang/$d =="; ( cd "$d"
       run composer install --no-interaction --no-progress
       run composer run-script lint --no-interaction 2>/dev/null || true
-      run composer run-script test --no-interaction 2>/dev/null || run ./vendor/bin/phpunit || true )
+      run composer run-script test --no-interaction )
   done
 }
 
@@ -65,7 +66,7 @@ do_java() {
 do_dotnet() {
   for d in $(find . -maxdepth 2 \( -name '*.csproj' -o -name '*.sln' \) -printf '%h\n' 2>/dev/null | sort -u); do
     [ -d "$d" ] || continue
-    any=1; echo "== dotnet: $lang/$d =="; ( cd "$d"; run dotnet build --nologo; run dotnet test --nologo || true )
+    any=1; echo "== dotnet: $lang/$d =="; ( cd "$d"; run dotnet build --nologo; run dotnet test --nologo )
   done
 }
 
@@ -82,8 +83,8 @@ do_ruby() {
   for d in $(project_dirs Gemfile); do
     any=1; echo "== ruby: $lang/$d =="; ( cd "$d"
       run bundle install
-      run bundle exec rubocop 2>/dev/null || true
-      run bundle exec rake test 2>/dev/null || run bundle exec rspec 2>/dev/null || true )
+      run bundle exec rubocop
+      run bundle exec rake coverage )
   done
 }
 

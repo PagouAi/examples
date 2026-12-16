@@ -17,8 +17,8 @@ only.
 
 | Requirement | Minimum | Notes |
 | --- | --- | --- |
-| Ruby | 3.2 | Uses `net/http` from the standard library. Tested on the current stable (3.3). |
-| Bundler | 2.4+ | `gem install bundler` if it is not already present. |
+| Ruby | 3.3 | Uses `net/http` from the standard library. CI covers Ruby 3.3 and 3.4. |
+| Bundler | 4.1+ | `gem install bundler` if it is not already present. |
 | Sandbox token | — | Create one in your Pagou dashboard (sandbox and production tokens are separate). |
 
 ## Setup

@@ -5,7 +5,7 @@ reference implementation the other languages in this repository mirror.
 
 Every flow ships in two variants so you can compare integration styles:
 
-- **`raw-http`** — a small, dependency-free client built on the native `fetch` (Node 18+). It shows
+- **`raw-http`** — a small, dependency-free client built on the native `fetch`. It shows
   exactly what happens on the wire: auth, correlation ids, idempotency keys, timeouts, retries,
   typed errors and redacted logging.
 - **`api-sdk`** — the same flow using the official [`@pagouai/api-sdk`](https://www.npmjs.com/package/@pagouai/api-sdk).
@@ -18,7 +18,7 @@ Every flow ships in two variants so you can compare integration styles:
 
 | Requirement | Minimum | Notes |
 | --- | --- | --- |
-| Node.js | 18.18 | Uses the global `fetch`. Also runs on Bun and Deno. |
+| Node.js | 22.13 (22.x), 24.x or 26+ | Uses the global `fetch`. Also runs on Bun and Deno. |
 | Package manager | npm 9+ | `pnpm` / `yarn` work equally well. |
 | Sandbox token | — | Create one in your Pagou dashboard (sandbox and production tokens are separate). |
 

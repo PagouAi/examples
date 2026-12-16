@@ -2,6 +2,8 @@
 
 source "https://rubygems.org"
 
+ruby ">= 3.3"
+
 # Runtime: dotenv loads .env in the examples; webrick backs the two tiny demo
 # servers (card Payment Element + webhook receiver). The HTTP client itself uses
 # only the standard library (net/http).
@@ -9,8 +11,8 @@ gem "dotenv", "~> 3.1"
 gem "webrick", "~> 1.8"
 
 group :development, :test do
-  gem "minitest", "~> 6.0"
+  gem "minitest", "~> 6.1"
   gem "rake", "~> 13.2"
-  gem "rubocop", "~> 1.89", require: false
-  gem "simplecov", "~> 0.22", require: false
+  gem "rubocop", "~> 1.93", require: false
+  gem "simplecov", "~> 1.3", require: false
 end

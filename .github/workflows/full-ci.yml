@@ -35,7 +35,7 @@ jobs:
     uses: ./.github/workflows/reusable-language.yml
     with:
       language: typescript
-      versions: '["20", "24"]'
+      versions: '["22.13.0", "24", "26"]'
 
   python:
     uses: ./.github/workflows/reusable-language.yml
@@ -47,7 +47,7 @@ jobs:
     uses: ./.github/workflows/reusable-language.yml
     with:
       language: php
-      versions: '["8.1", "8.3"]'
+      versions: '["8.1", "8.3", "8.4"]'
 
   java:
     uses: ./.github/workflows/reusable-language.yml
@@ -71,7 +71,7 @@ jobs:
     uses: ./.github/workflows/reusable-language.yml
     with:
       language: ruby
-      versions: '["3.2", "3.3"]'
+      versions: '["3.3", "3.4"]'
 
   full-ci-gate:
     name: Full CI gate

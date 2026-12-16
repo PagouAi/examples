@@ -13,7 +13,7 @@ past-due and cancellation are delivered as webhooks (see [../webhooks](../webhoo
 
 ## Prerequisites
 
-Node 18.18+, a sandbox `PAGOU_API_TOKEN`, and a `pgct_*` card token from the
+Node.js (22.x from 22.13, 24.x or 26+), a sandbox `PAGOU_API_TOKEN`, and a `pgct_*` card token from the
 [Payment Element](../payments/card-element/) (subscription mode). Provide it as `PAGOU_CARD_TOKEN`.
 **Sandbox dependency:** creates a real sandbox customer and subscription.
 

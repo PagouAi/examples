@@ -15,7 +15,7 @@ pagination. Each operation is a small `net/http` script.
 
 ## Prerequisites
 
-Ruby 3.2+ and a sandbox `PAGOU_API_TOKEN` (see the [Ruby README](../README.md#setup)).
+Ruby 3.3+ and a sandbox `PAGOU_API_TOKEN` (see the [Ruby README](../README.md#setup)).
 `bundle install` at the `ruby/` root. **Sandbox dependency:** these calls create real sandbox
 transactions.
 
